@@ -4,6 +4,9 @@
 
 (setq inhibit-startup-screen t)
 
+;; Font size to 12pt (= 120/10).
+(set-face-attribute 'default nil :height 120)
+
 ;; Remove tool bar
 (tool-bar-mode -1)
 (menu-bar-mode -1)
